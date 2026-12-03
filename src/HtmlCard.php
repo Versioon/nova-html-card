@@ -19,7 +19,7 @@ class HtmlCard extends Card
     public function __construct()
     {
         parent::__construct('versioon-html-card');
-        if (request()->is('nova-api/metrics/*')) {
+        if (request()->is('nova-api/*/metrics/*')) {
             return;
         }
 
