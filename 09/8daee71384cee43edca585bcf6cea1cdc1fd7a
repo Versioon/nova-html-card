@@ -1,0 +1,19 @@
+src/HtmlCard.php
+  s_1b954f673df5d5::t_80909375e16713 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "098daee71384cee43edca585bcf6cea1cdc1fd7a",
+  "prompts": {},
+  "sessions": {
+    "s_1b954f673df5d5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "644d4758-a8b3-4272-8ba2-61ee557852c0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Tarvo Reinpalu <tarvo@versioon.ee>"
+    }
+  }
+}
